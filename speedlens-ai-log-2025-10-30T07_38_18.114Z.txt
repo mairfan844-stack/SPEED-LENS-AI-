@@ -1,0 +1,5 @@
+Date: 01:08 PM
+Plate: WD-71817
+Confidence: 88%
+Analysis: The plate is visible but heavily blurred due to motion, making some characters challenging to distinguish despite blur reduction.
+---
